@@ -68,7 +68,7 @@ TCControllerNode::TCControllerNode(const rclcpp::NodeOptions & options)
 
   // Create diagnostics publisher
   diagnostics_pub_ = this->create_publisher<diagnostic_msgs::msg::DiagnosticArray>(
-    "/diagnostics",
+    "diagnostics",
     rclcpp::QoS(10));
 
   // Create timers

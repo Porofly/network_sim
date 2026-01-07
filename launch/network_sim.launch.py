@@ -30,7 +30,7 @@ def generate_launch_description():
     network_sim_node = Node(
         package='network_sim',
         executable='network_sim_node',
-        name=['network_sim_', LaunchConfiguration('instance_id')],
+        namespace=['network_sim_', LaunchConfiguration('instance_id')],
         parameters=[{
             # V2V parameters
             # Note: reference_vehicle_id should match ROS2 topic (/vehicle1, /vehicle2, ...)
